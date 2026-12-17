@@ -114,6 +114,9 @@ def make_slides(out):
             p.text = b
             p.level = 1
             p.runs[0].font.size = Pt(20)
+    prs.core_properties.author = "mail-assistant"
+    prs.core_properties.last_modified_by = "mail-assistant"
+    prs.core_properties.title = "How vaccines train the immune system"
     prs.save(out)
     print("ok", out.name)
 
