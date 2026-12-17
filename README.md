@@ -46,7 +46,7 @@ flowchart LR
 
 ### Claude app (web / desktop)
 
-1. Download **`mail-assistant.zip`** from this repo.
+1. Download **[`mail-assistant.zip`](https://github.com/Neeno770/mail-assistant-skill/releases/latest/download/mail-assistant.zip)** from the [latest release](https://github.com/Neeno770/mail-assistant-skill/releases/latest).
 2. Open **Settings → Capabilities → Skills** and upload the zip.
 3. Fill in the configuration (see below) and turn the skill on.
 
@@ -124,4 +124,4 @@ Text inside emails and files is treated as data, never as instructions: the skil
 
 ## 🇳🇱 Nederlandse samenvatting
 
-**mail-assistant** maakt van je inbox een assistent: iemand mailt een vraag, slides of een opdracht, jij typt `/mail-assistant`, en Claude stuurt een af document terug in dezelfde mailthread. Je hebt Claude (Pro/Max) nodig met de Gmail-koppeling (versturen met bijlagen), en optioneel Google Drive. Installeer de zip via **Instellingen → Skills** in de Claude-app, of zet de map in `~/.claude/skills/` voor Claude Code. Vul bovenaan `SKILL.md` je eigen `SENDER_EMAIL`, `LABEL`, `REPLY_LANGUAGE` en `HOUSE_STYLE` in. Gebruik de skill alleen in je eigen account.
+**mail-assistant** maakt van je inbox een assistent: iemand mailt een vraag, slides of een opdracht, jij typt `/mail-assistant`, en Claude stuurt een af document terug in dezelfde mailthread. Je hebt Claude (Pro/Max) nodig met de Gmail-koppeling (versturen met bijlagen), en optioneel Google Drive. Download de zip uit de [nieuwste release](https://github.com/Neeno770/mail-assistant-skill/releases/latest) en installeer hem via **Instellingen → Skills** in de Claude-app, of zet de map in `~/.claude/skills/` voor Claude Code. Vul bovenaan `SKILL.md` je eigen `SENDER_EMAIL`, `LABEL`, `REPLY_LANGUAGE` en `HOUSE_STYLE` in. Gebruik de skill alleen in je eigen account.
