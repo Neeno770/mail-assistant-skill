@@ -25,8 +25,11 @@ Then fill in the [Configuration](#️-configuration) block at the top of `SKILL.
 
 Turn your inbox into an assistant: someone emails a question, slides or an assignment, you type `/mail-assistant`, and they get a finished document back. Claude reads the whole thread, every attachment and Drive link, and builds exactly what was asked: a clean `.docx`, a real infographic, a poster or slides. It replies in the same thread with the files attached and labels the thread as done.
 
-<!-- Demo screenshot: replace docs/demo.png with your own and uncomment the line below -->
-<!-- ![Demo](docs/demo.png) -->
+![Demo: an email with slides becomes study notes and an infographic](docs/demo.png)
+
+<p align="center"><img src="docs/demo/demo.gif" alt="Demo animation" width="600"></p>
+
+<sub>Fictional example: sender `alex@example.com`, made-up slides. All demo files and the script that builds them are in [`docs/demo/`](docs/demo/).</sub>
 
 ## 🔄 How it flows
 
