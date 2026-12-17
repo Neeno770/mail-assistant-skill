@@ -13,6 +13,14 @@
 
 ---
 
+## ⚡ Quick install
+
+```bash
+npx skills add Neeno770/mail-assistant-skill
+```
+
+Then fill in the [Configuration](#️-configuration) block at the top of `SKILL.md`.
+
 ## ✨ What it does
 
 Turn your inbox into an assistant: someone emails a question, slides or an assignment, you type `/mail-assistant`, and they get a finished document back. Claude reads the whole thread, every attachment and Drive link, and builds exactly what was asked: a clean `.docx`, a real infographic, a poster or slides. It replies in the same thread with the files attached and labels the thread as done.
